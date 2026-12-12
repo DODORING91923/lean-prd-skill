@@ -2,7 +2,7 @@
 
 | 제품 | 버전 | 최종 수정 | 관련 가설 |
 |---|---|---|---|
-| GROUP RIDE | 0.1 | 2026-12-12 | 전체 |
+| GROUP RIDE | 0.2 | 2026-12-12 | 전체 |
 
 > 1인 개발 프로젝트다. FTE는 **본인 가용 시간 대비 배분 비율(가정)**이며, 본인의 실제 주당 가용 시간은 **미확인**이다.
 
@@ -11,8 +11,8 @@
 | 역할 | 책임 | 필요 역량 (구체 기술) | 투입 (FTE) | 담당 마일스톤 | 충원 상태 |
 |---|---|---|---|---|---|
 | 기획 / PM | 가설·지표 관리, 인터뷰 5~10건 진행, 실험 섭외·운영, Persevere/Pivot 결정 | 반구조화 인터뷰, Google Forms 설문 설계, SQL 기초 집계 | 0.3 | MS0~MS3 | 본인 |
-| 개발 (풀스택) | 모바일 웹 화면, Supabase 스키마·RLS·Realtime, 지도 SDK 연동, 브라우저 위치 API, 분석 이벤트 | Stage 1 코드의 프레임워크(미확인), Supabase(Postgres·Auth·Realtime), Kakao Maps JS SDK 또는 MapLibre GL | 0.5 | MS0~MS3 | 본인 |
-| 테스트 / QA | 기기별 위치 갱신 실측(화면 꺼짐·앱 전환), 실주행 테스트 진행 체크리스트 | 실기기 iOS·Android 브라우저 확보 (보유 기기 미확인) | 0.1 | MS0~MS1 | 본인 + 실주행 참여자 5명 (미확보) |
+| 개발 (풀스택) | 모바일 웹/PWA 화면, Supabase 스키마·RLS·Realtime, 지도 연동, 브라우저 위치 API, 측정 장치(분석 이벤트, 미구현) | React 19·Vite·TypeScript (v0.2 코드 확인), Supabase(Postgres·Auth·Realtime), MapLibre GL + OpenFreeMap | 0.5 | MS0~MS3 | 본인 |
+| 테스트 / QA | 정차 상태 기기 관찰(앱 전환·화면 잠금·Wake Lock), E1 관찰 기록지 운영 | 실기기 iOS·Android 브라우저 확보 (보유 기기 미확인) | 0.1 | MS0~MS1 | 본인 + E1 참여자 5명 (미확보) |
 | 문서화 | PRD·BML 로그·실험 Issue 갱신, 결과 기록 | Markdown, GitHub Issues/Projects | 0.1 | MS0~MS3 | 본인 + 도구(Claude Code 보조) |
 | 디자인 | 참여 흐름·지도 화면 UI | 기본 UI 컴포넌트, 지도 SDK 기본 마커 | 0 (도구 대체) | MS0~MS1 | 도구 대체 |
 | 데이터 분석 | M1~M8 집계, 이동수단별 분해 | SQL, 스프레드시트 | 0 (기획/PM에 포함) | MS0~MS3 | 본인 (PM 겸임) |
@@ -22,7 +22,7 @@
 - 본인 커버: 기획, 개발, 테스트 운영, 문서화, 데이터 집계
 - 도구로 대체: 디자인(기본 컴포넌트·지도 기본 마커), 백엔드 서버(Supabase), 설문(Google Forms), 분석(Supabase SQL → MS2부터 PostHog 검토), 문서 초안(Claude Code), 일정·실험 추적(GitHub Issues/Projects)
 - 외주·채용 필요: 위치정보 법률 확인 (MS2 공개 모집 전), 디자인 외주 (MS2 통과 후 온보딩 개선이 필요할 때)
-- 외부 협력 (무급, 미확보): 실주행 참여자 5명, 동호회 운영진 1명 (MS3 채널)
+- 외부 협력 (무급): E1 참여자 5명 (확보·참여 완료), 동호회 운영진 1명 (MS3 채널, 미확보)
 
 ## 2. 마일스톤별 팀 구성
 
