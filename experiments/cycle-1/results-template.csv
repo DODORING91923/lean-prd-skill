@@ -1,0 +1,1 @@
+participant_code,device_browser,transport,interview_done,m1_problem_case(0/1),invite_opened(0/1),location_shared(0/1),m3_coverage(0-1),hidden_share_of_gap(0-1),battery_start_pct,battery_end_pct,m4_agree(1-5),stopped_reason,qualitative_note,data_type(real)
